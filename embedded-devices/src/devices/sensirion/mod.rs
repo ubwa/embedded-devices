@@ -15,6 +15,20 @@ pub mod scd41;
 pub mod scd43;
 
 #[cfg(any(
+    feature = "sensirion-sen50",
+    feature = "sensirion-sen54",
+    feature = "sensirion-sen55"
+))]
+pub mod sen5x;
+
+#[cfg(feature = "sensirion-sen50")]
+pub mod sen50;
+#[cfg(feature = "sensirion-sen54")]
+pub mod sen54;
+#[cfg(feature = "sensirion-sen55")]
+pub mod sen55;
+
+#[cfg(any(
     feature = "sensirion-sen63c",
     feature = "sensirion-sen65",
     feature = "sensirion-sen66",
