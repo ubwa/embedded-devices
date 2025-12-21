@@ -52,6 +52,8 @@ all-devices = [
 	"microchip-mcp9808",
 	"microchip-mcp3204",
 	"microchip-mcp3208",
+	"sciosense-ens160",
+	"sciosense-ens161",
 	"texas_instruments-ina219",
 	"texas_instruments-ina226",
 	"texas_instruments-ina228",
@@ -111,6 +113,10 @@ sensirion-sen68 = []
 sensirion-sgp30 = []
 sensirion-sgp40 = []
 sensirion-sgp41 = []
+
+# ScioSense
+sciosense-ens160 = []
+sciosense-ens161 = []
 
 [package.metadata.docs.rs]
 all-features = true
