@@ -46,3 +46,15 @@ pub mod sen65;
 pub mod sen66;
 #[cfg(feature = "sensirion-sen68")]
 pub mod sen68;
+
+#[cfg(feature = "sensirion-sgp30")]
+pub mod sgp30;
+
+#[cfg(any(feature = "sensirion-sgp40", feature = "sensirion-sgp41"))]
+pub mod sgp4x;
+
+#[cfg(feature = "sensirion-sgp40")]
+pub mod sgp40;
+
+#[cfg(feature = "sensirion-sgp41")]
+pub mod sgp41;

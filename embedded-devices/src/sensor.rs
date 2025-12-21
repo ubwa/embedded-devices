@@ -115,6 +115,8 @@ define_sensor_measurement!(Pressure, Pressure, "pressure");
 define_sensor_measurement!(RelativeHumidity, Ratio, "relative humidity");
 define_sensor_measurement!(SoilMoisture, Ratio, "soil moisture");
 define_sensor_measurement!(Temperature, ThermodynamicTemperature, "temperature");
+define_sensor_measurement!(TvocConcentration, Ratio, "TVOC concentration");
+define_sensor_measurement!(Eco2Concentration, Ratio, "eCO2 concentration");
 define_sensor_measurement!(VocIndex, Ratio, "VOC index");
 define_sensor_measurement!(Voltage, ElectricPotential, "voltage");
 define_sensor_measurement!(WindSpeed, Velocity, "wind speed");

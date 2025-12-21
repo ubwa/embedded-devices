@@ -68,6 +68,9 @@ all-devices = [
 	"sensirion-sen65",
 	"sensirion-sen66",
 	"sensirion-sen68",
+	"sensirion-sgp30",
+	"sensirion-sgp40",
+	"sensirion-sgp41",
 ]
 
 # Analog Devices
@@ -105,6 +108,9 @@ sensirion-sen63c = []
 sensirion-sen65 = []
 sensirion-sen66 = []
 sensirion-sen68 = []
+sensirion-sgp30 = []
+sensirion-sgp40 = []
+sensirion-sgp41 = []
 
 [package.metadata.docs.rs]
 all-features = true
