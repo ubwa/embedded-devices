@@ -73,6 +73,9 @@ all-devices = [
 	"sensirion-sgp30",
 	"sensirion-sgp40",
 	"sensirion-sgp41",
+	"sensirion-sht40",
+	"sensirion-sht41",
+	"sensirion-sht45",
 ]
 
 # Analog Devices
@@ -113,6 +116,9 @@ sensirion-sen68 = []
 sensirion-sgp30 = []
 sensirion-sgp40 = []
 sensirion-sgp41 = []
+sensirion-sht40 = []
+sensirion-sht41 = []
+sensirion-sht45 = []
 
 # ScioSense
 sciosense-ens160 = []

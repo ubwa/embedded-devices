@@ -39,6 +39,8 @@ Below you will find a list of all currently supported devices. Please visit thei
 | Texas Instruments | INA228 | I2C | 85V, 20-bit current shunt and power monitor | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/texas_instruments/ina228/index.html) |
 | Texas Instruments | TMP102 | I2C | Temperature sensor with ±0.5°C to ±3°C accuracy depending on the temperature range | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/texas_instruments/tmp102/index.html) |
 | Texas Instruments | TMP117 | I2C | Temperature sensor with ±0.1°C to ±0.3°C accuracy depending on the temperature range | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/texas_instruments/tmp117/index.html) |
+| ScioSense | ENS160 | I2C | Digital metal-oxide multi-gas sensor for indoor air quality (eCO₂, TVOC, AQI) | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sciosense/ens160/index.html) |
+| ScioSense | ENS161 | I2C | Digital metal-oxide multi-gas sensor for indoor air quality (eCO₂, TVOC, AQI) | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sciosense/ens161/index.html) |
 | Sensirion | SCD40 | I2C | Photoacoustic NDIR CO₂ sensor (400-2000ppm) ±50ppm ±5.0%m.v. | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/scd40/index.html) |
 | Sensirion | SCD41 | I2C | Improved photoacoustic NDIR CO₂ sensor (400-5000ppm) ±50ppm ±2.5%m.v. | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/scd41/index.html) |
 | Sensirion | SCD43 | I2C | High accureacy photoacoustic NDIR CO₂ sensor (400-5000ppm) ±30ppm ±3.0%m.v. | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/scd43/index.html) |
@@ -50,6 +52,12 @@ Below you will find a list of all currently supported devices. Please visit thei
 | Sensirion | SEN65 | I2C | Particulate matter (PM1, PM2.5, PM4, PM10), VOC, NOₓ, temperature and relative humidity sensor | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sen65/index.html) |
 | Sensirion | SEN66 | I2C | Particulate matter (PM1, PM2.5, PM4, PM10), CO₂, VOC, NOₓ, temperature and relative humidity sensor | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sen66/index.html) |
 | Sensirion | SEN68 | I2C | Particulate matter (PM1, PM2.5, PM4, PM10), CO₂, VOC, NOₓ, HCHO, temperature and relative humidity sensor | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sen68/index.html) |
+| Sensirion | SGP30 | I2C | Metal-oxide gas sensor for VOC and eCO₂ | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sgp30/index.html) |
+| Sensirion | SGP40 | I2C | Metal-oxide gas sensor for VOC index | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sgp40/index.html) |
+| Sensirion | SGP41 | I2C | Metal-oxide gas sensor for VOC and NOₓ index | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sgp41/index.html) |
+| Sensirion | SHT40 | I2C | Digital temperature and humidity sensor ±0.2°C, ±1.8%RH | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sht40/index.html) |
+| Sensirion | SHT41 | I2C | Digital temperature and humidity sensor ±0.2°C, ±1.8%RH | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sht41/index.html) |
+| Sensirion | SHT45 | I2C | High-accuracy digital temperature and humidity sensor ±0.1°C, ±1.0%RH | [Docs](https://docs.rs/embedded-devices/latest/embedded_devices/devices/sensirion/sht45/index.html) |
 
 ## Quick start
 
